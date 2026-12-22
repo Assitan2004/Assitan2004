@@ -1,98 +1,42 @@
-# Assitan Yayi TOURE
-
-**Data Analytics & Data Engineering | Business Intelligence & Artificial Intelligence**
-
-De la collecte des données à l'aide à la décision, je conçois des solutions permettant de structurer, fiabiliser et valoriser les données.
-
-Mes compétences en développement informatique renforcent ma capacité à allier analyse, automatisation et intelligence artificielle pour répondre à des problématiques métiers concrètes.
-
-[LinkedIn](https://www.linkedin.com/in/assitan-yayi-tour%C3%A9-0667902b1/) | [Portfolio](https://assitan2004.github.io/portfolio/)
-
----
-
 ## Situation et formation
 
-- **2026 – 2028 | Efrei Paris**  
-  Mastère Data Engineering et Intelligence Artificielle — En cours.
+### Efrei Paris | 2026 – 2028
 
-- **2023 – 2026 | ECE Paris**  
-  Bachelor Développeur Data et IA — 180 crédits ECTS.  
-  Deux années de tronc commun informatique et une année de spécialisation en Data et Intelligence Artificielle.
+**Mastère Data Engineering et Intelligence Artificielle — En cours**
 
-## Expérience professionnelle
+Formation spécialisée dans la conception, le déploiement et la sécurisation des architectures de données et des solutions d'intelligence artificielle.
 
-### People Inc — Développeuse Fullstack et Data
+Principaux domaines d'enseignement :
 
-*Paris, France | Juillet – Septembre 2026*
+- Data Engineering : architectures de données, intégration et traitement de données massives.
+- Intelligence artificielle : Machine Learning, NLP et IA générative.
+- Cloud Computing : stockage, traitement et déploiement de solutions Data.
+- Automatisation : MLOps et DataOps.
+- Qualité, sécurité et gouvernance des données.
+- Pilotage de projets Data et management d'équipe.
 
-- Nettoyage, structuration et fiabilisation des données dans PostgreSQL.
-- Gestion des bases de données relationnelles et contrôle de la cohérence des données.
-- Développement d'API REST avec NestJS pour faciliter l'accès et l'exploitation des données.
-- Conception de maquettes avec Figma et développement d'interfaces avec React et Next.js.
-- Réalisation de tests fonctionnels et rédaction de documentation technique.
-- Collaboration en binôme et résolution de problématiques techniques.
+**Certification préparée :** Expert en ingénierie de données — RNCP40875, niveau 7 (Bac+5).
 
----
+### ECE Paris | 2023 – 2026
 
-## Projets sélectionnés
+**Bachelor Développeur Data et IA — Diplôme obtenu, 180 crédits ECTS**
 
-### Data Engineering & NLP
+Formation en informatique sur trois ans, comprenant deux années de tronc commun et une dernière année de spécialisation en Data et Intelligence Artificielle.
 
-| Projet | Problème traité | Réalisations et résultats |
-|---|---|---|
-| [Avis Compare](https://github.com/Assitan2004/avis-compare-data-pipeline) | Faciliter la prise de décision d'achat à partir des avis clients. | Pipeline ETL automatisé, traitement de plus de 36 000 avis Amazon, analyse des sentiments, PostgreSQL, Hugging Face, FastAPI, Vue.js, Docker et CI/CD. |
+**Spécialisation Data et IA — B3 (2025 – 2026)**
 
-### Data Analytics & Business Intelligence
+- Analyse, traitement et visualisation des données.
+- Statistiques et analyse prédictive.
+- Machine Learning et intelligence artificielle.
+- Business Intelligence et aide à la décision.
+- Intégration, transformation et gestion des données.
 
-| Projet | Problème traité | Réalisations et résultats |
-|---|---|---|
-| [Superstore](https://github.com/Assitan2004/Analyse-de-donn-es-Superstore) | Évaluer les performances commerciales et identifier les leviers de rentabilité. | Analyse de 9 994 transactions, étude du chiffre d'affaires et des bénéfices, identification de trois sous-catégories déficitaires et recommandations métiers. |
-| [HR Analytics](https://github.com/Assitan2004/projet-hr-analytics) | Comprendre les distributions salariales et identifier les anomalies. | Analyse statistique descriptive, visualisation des données et détection de 29 valeurs salariales atypiques avec la méthode IQR. |
+**Tronc commun informatique — B1 & B2 (2023 – 2025)**
 
-### Data Science & Artificial Intelligence
+- Algorithmique et programmation.
+- Développement web et logiciel.
+- Bases de données relationnelles.
+- Systèmes et réseaux informatiques.
+- Conception et gestion de projets informatiques.
 
-| Projet | Problème traité | Réalisations et résultats |
-|---|---|---|
-| [Horizon IA](https://github.com/Assitan2004/HorizonIA) | Faciliter la gestion financière et anticiper les dépenses. | Analyse des dépenses, prévisions à trois mois, détection d'anomalies par Z-score, tableau de bord interactif et recommandations personnalisées avec l'API Claude. |
-
-### Innovation & Entrepreneuriat
-
-| Projet | Problème traité | Réalisations et résultats |
-|---|---|---|
-| [AgroConnect Africa](https://assitan2004.github.io/site_vitrine_agroconnect/) | Faciliter la mise en relation des agriculteurs, entreprises agricoles et investisseurs en Afrique. | Conception d'une plateforme numérique et coordination d'une équipe de quatre personnes. |
-| [Controls](https://assitan2004.github.io/site_entreprise/) | Accompagner les particuliers dans la réalisation de leurs projets numériques. | Initiative entrepreneuriale menée en binôme, analyse des besoins et développement de plus de huit sites web. |
-
----
-
-## Compétences techniques
-
-| Domaine | Compétences et technologies |
-|---|---|
-| Data Analytics | Python, SQL, Pandas, NumPy, analyse exploratoire, traitement et visualisation des données |
-| Data Engineering | Pipelines ETL, intégration, modélisation, qualité et fiabilisation des données |
-| Business Intelligence | Power BI, Tableau, Excel avancé, Power Query, reporting, KPI |
-| Statistiques | Statistiques descriptives, régressions, séries temporelles, IQR, Z-score |
-| Machine Learning | Scikit-learn, classification, régression, arbres de décision, Random Forest |
-| Intelligence Artificielle | Deep Learning, PyTorch, NLP, Hugging Face, IA générative, LLM |
-| Bases de données | PostgreSQL, MySQL, SQL |
-| Automatisation | Power Apps, Power Automate |
-| Développement informatique | HTML, CSS, JavaScript, React, Next.js, Node.js, NestJS, Flask, FastAPI, API REST |
-| Outils techniques | Git, GitHub, Docker, CI/CD, AWS, Jira, Figma |
-
-## Certifications
-
-- **Python Fundamentals for Data Science**  
-  DataScientest / OMNES Education TECHaway — Juillet 2025.
-
-## Langues
-
-- **Français :** langue maternelle.
-- **Anglais :** anglais technique.
-
----
-
-## Contact
-
-- **LinkedIn :** [Assitan Yayi TOURE](https://www.linkedin.com/in/assitan-yayi-tour%C3%A9-0667902b1/)
-- **Portfolio :** [Découvrir mes réalisations](https://assitan2004.github.io/portfolio/)
-- **Localisation :** Île-de-France, France.
+Formation axée sur la pratique, la résolution de problématiques concrètes et la réalisation de projets académiques.
